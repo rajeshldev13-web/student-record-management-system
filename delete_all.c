@@ -8,7 +8,6 @@
 
 
 
-/* Delete all records */
 void delete_all(STUDENT **head)
 {
     STUDENT *temp;
